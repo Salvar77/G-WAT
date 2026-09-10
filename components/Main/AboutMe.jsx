@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import classes from "./AboutMe.module.scss";
-import foto from "../../assets/image/sonel2.png";
+import foto from "../../assets/image/sonel2.webp";
 import Link from "next/link";
 
 const AboutMe = () => {

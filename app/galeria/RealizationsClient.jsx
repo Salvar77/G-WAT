@@ -3,7 +3,7 @@ import { useState } from "react";
 import Modal from "react-modal";
 import classes from "./Realizations.module.scss";
 import galleryHeroImageMobile from "../../assets/image/hero8_640.png";
-import galleryHeroImageDesktop from "../../assets/image/hero8_1920.png";
+import galleryHeroImageDesktop from "../../assets/image/hero8_1920.webp";
 
 import { FaArrowCircleRight, FaArrowCircleLeft } from "react-icons/fa";
 import Image from "next/image";

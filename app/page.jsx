@@ -1,6 +1,6 @@
 import Hero from "@/components/Main/Hero";
 import heroImageMobile from "../assets/image/hero5_640.png";
-import heroImageDesktop from "../assets/image/hero5_1920.png";
+import heroImageDesktop from "../assets/image/hero5_1920.webp";
 import Gallery from "@/components/Main/Gallery";
 import PriceList from "@/components/Main/PriceList";
 import BookingPage from "@/components/Calendar/BookingPage";
