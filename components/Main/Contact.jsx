@@ -21,7 +21,9 @@ const Contact = () => {
               width={24}
               height={24}
             />
-            <span className={classes.contact__text}>{phone.number}</span>
+            <a href={`tel:${phone.number.replace(/\s/g, '')}`} className={classes.contact__text}>
+              {phone.number}
+            </a>
           </span>
         </p>
         <p className={classes.contact__info}>
@@ -33,7 +35,9 @@ const Contact = () => {
               width={24}
               height={24}
             />
-            <span>{email.address}</span>
+            <a href={`mailto:${email.address}`} className={classes.contact__text}>
+              {email.address}
+            </a>
           </span>
         </p>
       </div>
