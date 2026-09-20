@@ -51,8 +51,16 @@
 
   &__text {
     color: $green2;
+    text-decoration: none !important;
+    position: relative;
+    z-index: 10;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    
+    &:hover {
+      color: lighten($green2, 10%);
+    }
   }
-
   &__icon {
     margin-right: 0.7rem;
   }
